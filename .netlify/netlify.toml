@@ -1,0 +1,28 @@
+plugins = []
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "D:\\project\\paisa-chic-finances-main\\paisa-chic-finances-main\\dist"
+publishOrigin = "ui"
+commandOrigin = "ui"
+base = "D:\\project\\paisa-chic-finances-main\\paisa-chic-finances-main"
+command = "npm run build"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
